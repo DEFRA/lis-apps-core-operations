@@ -13,8 +13,10 @@ updates:
     commit-message:
       prefix: 'BOT:'
     versioning-strategy: increase
+    # Transitive packages too: nothing else refreshes them in the lockfile, so
+    # a fix within a parent's range would otherwise never arrive.
     allow:
-      - dependency-type: direct
+      - dependency-type: all
     cooldown:
       default-days: 3
       # Our own packages are released and consumed the same day.
