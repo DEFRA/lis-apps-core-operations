@@ -17,8 +17,7 @@ export default defineConfig({
         'postcss.config.js',
         'stylelint.config.js',
         'vitest.config.js',
-        '.sonarlint',
-        'babel.config.cjs'
+        '.sonarlint'
       ]
     }
   }
